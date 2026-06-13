@@ -1,0 +1,50 @@
+#### Insight 1
+Most mutual fund schemes exhibited a steady upward NAV trajectory between 2022 and 2025, reflecting sustained market growth and long-term wealth creation potential.
+
+**Supporting Chart:** Figure 1 – NAV Trend Analysis (2022–2025)
+
+### Insight 2
+SBI Mutual Fund maintained market leadership, with AUM increasing from approximately ₹6.18 lakh crore in 2022 to ₹12.50 lakh crore in 2025.
+
+**Supporting Chart:** Figure 2 – AUM Growth by Fund House
+
+### Insight 3
+Monthly SIP inflows showed consistent growth and reached an all-time high of ₹31,002 crore in December 2025, indicating strong retail investor participation.
+
+**Supporting Chart:** Figure 3 – Monthly SIP Inflow Trend
+
+### Insight 4
+Certain fund categories attracted significantly higher net inflows than others, highlighting changing investor preferences across market cycles.
+
+**Supporting Chart:** Figure 4 – Category-wise Net Inflow Heatmap
+
+### Insight 5
+The majority of investors belong to the working-age population, demonstrating strong mutual fund adoption among economically active individuals.
+
+**Supporting Chart:** Figure 5 – Investor Age Group Distribution
+
+### Insight 6
+Older investor groups tend to invest larger amounts, while younger investors generally contribute smaller but more frequent investments.
+
+**Supporting Chart:** Figure 6 – Investment Amount Distribution by Age Group
+
+### Insight 7
+A small number of states contribute a disproportionately large share of total investment volume, indicating regional concentration in mutual fund participation.
+
+**Supporting Chart:** Figure 7 – State-wise Investment Distribution
+
+
+### Insight 8
+T30 cities account for a majority of mutual fund investors, although B30 regions continue to expand their participation.
+
+**Supporting Chart:** Figure 8 – T30 vs B30 Investor Distribution
+
+### Insight 9
+Total mutual fund folios nearly doubled from 13.26 crore in January 2022 to 26.12 crore in December 2025, reflecting rapid growth in investor participation.
+
+**Supporting Chart:** Figure 9 – Mutual Fund Folio Growth (2022–2025)
+
+### Insight 10
+Financial Services and Information Technology dominate portfolio allocations, while the correlation matrix indicates that many funds move together in response to broader market trends.
+
+**Supporting Charts:** Figure 10 – Sector Allocation Donut Chart; Figure 11 – NAV Return Correlation Matrix
